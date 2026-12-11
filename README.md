@@ -1,11 +1,18 @@
 # Viela Roleplay — Loja
 
-Versão corrigida para GitHub Pages. A imagem de fundo é carregada por `./assets/viela_background_clean.jpg`.
+Loja estática para GitHub Pages.
 
-## Atualização
-Envie `index.html` e a pasta `assets` para a raiz do repositório `loja-viela`, substituindo os arquivos existentes. Depois aguarde o GitHub Pages publicar e atualize o navegador com Ctrl+F5.
+## Atualização do painel administrativo
+- Criação de produtos com nome, categoria livre, preço, descrição e benefícios.
+- Imagem por URL ou upload direto do computador.
+- Pré-visualização, troca e remoção da imagem.
+- Edição, ativação, ocultação e exclusão de produtos.
+- Mantém o catálogo inicial e o visual azul da Viela.
 
-A imagem precisa manter exatamente este caminho e nome:
-`assets/viela_background_clean.jpg`
+## Publicar no GitHub Pages
+Envie `index.html` e a pasta `assets` para a raiz do repositório e confirme o commit.
 
-Esta versão continua sendo front-end com armazenamento local no navegador; o painel não sincroniza dados entre visitantes.
+## Atenção sobre armazenamento
+Esta versão continua sendo um site estático. O catálogo, as configurações e as imagens enviadas pelo painel ficam no `localStorage` do navegador que fez a alteração. Portanto, as alterações não são sincronizadas automaticamente com outros visitantes ou dispositivos. Para um painel realmente compartilhado, com produtos e imagens publicados para todos, é necessário conectar um banco de dados, armazenamento de imagens e autenticação no servidor.
+
+Senha administrativa inicial: `viela2026` (altere em Configurações).
