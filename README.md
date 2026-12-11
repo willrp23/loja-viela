@@ -1,15 +1,11 @@
-# Viela Roleplay — Loja Oficial
+# Viela Roleplay — Loja
 
-Versão atualizada com o banner original da cidade como fundo e cartões de produtos em azul-claro e branco.
+Versão corrigida para GitHub Pages. A imagem de fundo é carregada por `./assets/viela_background_clean.jpg`.
 
-## Estrutura
-- `index.html` — loja, catálogo, filtros e painel administrativo.
-- `assets/viela_background_clean.jpg` — imagem de fundo sem a mensagem e o indicador de carregamento.
+## Atualização
+Envie `index.html` e a pasta `assets` para a raiz do repositório `loja-viela`, substituindo os arquivos existentes. Depois aguarde o GitHub Pages publicar e atualize o navegador com Ctrl+F5.
 
-## Publicar no GitHub Pages
-1. Envie `index.html` e a pasta `assets` para a raiz do repositório `loja-viela` (substituindo os arquivos existentes).
-2. Mantenha a pasta `assets` e o arquivo de imagem com esses nomes.
-3. Em Settings → Pages, use `main` e `/(root)`.
+A imagem precisa manter exatamente este caminho e nome:
+`assets/viela_background_clean.jpg`
 
-## Atenção
-Esta versão é front-end: catálogo e configurações são salvos no navegador (localStorage), não sincronizam entre dispositivos. A senha do painel fica no código e não é autenticação segura. O botão de compra encaminha para WhatsApp quando configurado; não processa pagamentos automaticamente.
+Esta versão continua sendo front-end com armazenamento local no navegador; o painel não sincroniza dados entre visitantes.
